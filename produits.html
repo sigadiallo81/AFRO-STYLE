@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produits – AFROSTYLE SHOP</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="logo-afro">AFRO</span><span class="logo-style">STYLE</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Accueil</a>
+        <a href="produits.html" class="nav__link active">Produits</a>
+        <a href="collections.html" class="nav__link">Collections</a>
+        <a href="apropos.html" class="nav__link">À propos</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="page-hero__overlay"></div>
+    <div class="page-hero__content">
+      <h1>Nos produits</h1>
+      <p>Découvrez toutes nos pièces exclusives, inspirées de la richesse africaine</p>
+    </div>
+  </section>
+
+  <!-- ========== CATALOGUE ========== -->
+  <section class="section bg-light">
+    <div class="container">
+
+      <!-- Filtres visuels (CSS uniquement) -->
+      <div class="filter-bar">
+        <span class="filter-bar__label">Collections :</span>
+        <a href="#hommes/femmes" class="filter-tag filter-tag--active">Hommes/Femmes</a>
+        <a href="#hommes" class="filter-tag">Hommes</a>
+        <a href="#femmes" class="filter-tag">Femmes</a>
+        <a href="#accessoires" class="filter-tag">Accessoires</a>
+      </div>
+
+      <!-- Grille produits -->
+      <div class="products-grid products-grid--large">
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/chemise.png" alt="Chemise Wax" class="product-card__image" />
+            <span class="product-card__tag">Homme</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Chemise Wax</h3>
+            <p class="product-card__desc">Chemise moderne avec des motifs africains, idéale pour les sorties et évenements.</p>
+            <p class="product-card__price">45 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/robe_africaine.png" alt="Robe Africaine" class="product-card__image" />
+            <span class="product-card__tag">Femme</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Robe Africaine</h3>
+            <p class="product-card__desc">Robe stylée et confortable inspirée des tissus  traditionnels.</p>
+            <p class="product-card__price">38 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/boubou_moderne.png" alt="Boubou Moderne" class="product-card__image" />
+            <span class="product-card__tag">Homme/Femme</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Boubou Moderne</h3>
+            <p class="product-card__desc">Boubou revisité avec une coupe contemporaine et des tissus wax.</p>
+            <p class="product-card__price">52 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/sacs_artisanaux.png" alt="Sac Artisanal" class="product-card__image" />
+            <span class="product-card__tag product-card__tag--promo">Accessoire</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Sac Artisanal</h3>
+            <p class="product-card__desc">Sac fabriqué à la main, en cuir et tissu africain.</p>
+            <p class="product-card__price">22 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/sandales.png" alt="Sandales" class="product-card__image" />
+            <span class="product-card__tag">Accessoire</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Sandales</h3>
+            <p class="product-card__desc">Sandales artisanales en cuir naturel, confortables et élégantes.</p>
+            <p class="product-card__price">60 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/ensemble_homme.png" alt="Ensemble Homme" class="product-card__image" />
+            <span class="product-card__tag">Homme</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Ensemble Homme</h3>
+            <p class="product-card__desc">Tenue complète chemise et pantalon assortis en Wax.</p>
+            <p class="product-card__price">28 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/jupes_wax.png" alt="Jupe Longue Wax" class="product-card__image" />
+            <span class="product-card__tag">Femme</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Jupe Longue Wax</h3>
+            <p class="product-card__desc">Jupe longue et fluide en tissu Wax aux couleurs vives.</p>
+            <p class="product-card__price">30 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image-wrap">
+            <img src="images/produits/accessoires_traditionnels.png" alt="Accessoire traditionnel" class="product-card__image" />
+            <span class="product-card__tag">Accessoire</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Accessoire traditionnel</h3>
+            <p class="product-card__desc">Bijoux et parures inspirés des traditions africaines.</p>
+            <p class="product-card__price">75 000 FCFA</p>
+            <a href="contact.html" class="btn btn--primary btn--sm">Commander</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="logo-afro">AFRO</span><span class="logo-style">STYLE</span> SHOP</span>
+        <p>La mode africaine moderne, élégante et accessible.</p>
+      </div>
+      <div class="footer__nav">
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="collections.html">Collections</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-phone"></i> +221 77 379 10 86</p>
+        <p><i class="fas fa-envelope"></i> siga@afrostyle.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</p>
+      </div>
+      <div class="footer__social">
+        <h4>Suivez-nous</h4>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 AFROSTYLE. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

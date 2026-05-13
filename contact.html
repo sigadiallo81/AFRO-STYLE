@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – AFROSTYLE SHOP</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="logo-afro">AFRO</span><span class="logo-style">STYLE</span>
+        <span class="logo-shop">SHOP</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Accueil</a>
+        <a href="produits.html" class="nav__link">Produits</a>
+        <a href="collections.html" class="nav__link">Collections</a>
+        <a href="apropos.html" class="nav__link">À propos</a>
+        <a href="contact.html" class="nav__link active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero page-hero--contact">
+    <div class="page-hero__overlay"></div>
+    <div class="page-hero__content">
+      <h1>Contactez-nous</h1>
+      <p>Nous sommes là pour vous répondre dans les plus brefs délais</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section">
+    <div class="container contact-layout">
+
+      <!-- Informations de contact -->
+      <div class="contact-info">
+        <span class="eyebrow">On vous écoute</span>
+        <h2 class="section-title">Parlons ensemble</h2>
+        <p>Vous souhaitez passer une commande, poser une question ou collaborer avec nous ? N'hésitez pas à nous écrire ou à nous appeler.</p>
+
+        <div class="contact-info__items">
+          <div class="contact-info__item">
+            <div class="contact-info__icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Téléphone</strong>
+              <p>+221 77 379 10 86</p>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@afrostyle.shop</p>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Adresse</strong>
+              <p>12 rue des Artisans, Médina<br/>Dakar, Sénégal</p>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Horaires</strong>
+              <p>Lun – Sam : 08h00 – 20h00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links" style="margin-top:2rem;">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div class="contact-form-wrap">
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex: Siga Diallo" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" placeholder="sigadiallo81@gmail.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet" placeholder="Ex : Commande, question produit…" />
+          </div>
+          <div class="form-group">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Décrivez votre demande…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <i class="fas fa-paper-plane"></i> Envoyer le message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="logo-afro">AFRO</span><span class="logo-style">STYLE</span> SHOP</span>
+        <p>La mode africaine moderne, élégante et accessible.</p>
+      </div>
+      <div class="footer__nav">
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="collections.html">Collections</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-phone"></i> +221 77 379 10 86</p>
+        <p><i class="fas fa-envelope"></i> siga@afrostyle.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</p>
+      </div>
+      <div class="footer__social">
+        <h4>Suivez-nous</h4>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 AFROSTYLE. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
